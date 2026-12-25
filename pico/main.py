@@ -1,4 +1,4 @@
-# main.py — Raspberry Pi Pico 2 W  ↔  ST3215 bus servo bridge
+# main.py — Raspberry Pi Pico W  ↔  ST3215 bus servo bridge
 #
 # ════════════════════════════ OVERVIEW ════════════════════════════
 # This program acts as a bridge between the Pico and the ST3215 servo:
