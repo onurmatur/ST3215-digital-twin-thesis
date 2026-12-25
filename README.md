@@ -48,7 +48,7 @@ The error grows above about 0.62 Hz, where the ±30° sine needs more accelerati
 ## Repository Structure
 
     ├── pico/
-    │   └── main.py                  # Raspberry Pi Pico 2 W MicroPython firmware (servo bus at 1 Mbps, half-duplex)
+    │   └── main.py                  # Raspberry Pi Pico W MicroPython firmware (servo bus at 1 Mbps, half-duplex)
     ├── pc/
     │   ├── bridge.py                # serial bridge, RoboDK update, live twin, test scenarios S and SN, logging
     │   ├── twin_model.py            # grey-box twin model (used live by bridge.py and offline by the analysis scripts)
@@ -100,7 +100,7 @@ Main columns of the measurement file:
 
 ---
 
-## Hardware Setup (Pico 2 W ↔ ST3215)
+## Hardware Setup (Pico W ↔ ST3215)
 
 The servo carries a two-part printed arm: a 100 mm curved part on the output shaft and an 80 mm straight part screwed to its end. No other load is attached.
 
@@ -120,7 +120,7 @@ Half-duplex single-wire serial bus at 1 Mbps:
 *(`robodk`, `pyserial`, `numpy`, `pandas`, `matplotlib`)*
 
 ### 2. Flash the microcontroller
-Copy `pico/main.py` to the Raspberry Pi Pico 2 W (for example with Thonny), then close Thonny and replug the Pico so that `main.py` runs.
+Copy `pico/main.py` to the Raspberry Pi Pico W (for example with Thonny), then close Thonny and replug the Pico so that `main.py` runs.
 
 ### 3. Run the bridge
 Open RoboDK (if the ST3215 mechanism is not open, `robodk/ST3215_station.rdk` is loaded automatically), set `PORT` in `pc/bridge.py` to the Pico's serial port, and run from the `pc` folder:
