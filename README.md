@@ -166,7 +166,7 @@ From the `pc` folder, one recording at a time (the thesis reports the mean of th
     SESSION_1 = DATA / "session_1" / "session_1_repeat_1"
     SESSION_2 = DATA / "session_2" / "session_2_repeat_1"
 
-`additional_analysis.py` reads all recordings of the three sessions and prints every value of the additional measurement and of the two calculations in Section 6.4 of the thesis:
+`additional_analysis.py` reads all recordings of the three sessions and prints the fit percentages, every value of the additional measurement, and the calculations on the Session 1 residual and the planar arm:
 
     python additional_analysis.py
 
